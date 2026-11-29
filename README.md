@@ -209,4 +209,6 @@ koto のスキルからは呼びません。どちらを使うかは、依頼の
 
 ## ライセンス
 
+koto は [MIT License](LICENSE) です。
+
 koto の一部は、[pstack](https://github.com/cursor/plugins/tree/main/pstack) を元にしています。pstack のライセンスは [THIRD_PARTY_NOTICES.md](plugin/THIRD_PARTY_NOTICES.md) にあります。
