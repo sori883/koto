@@ -1,6 +1,0 @@
-interface:
-  display_name: "Technical Research"
-  short_description: "Produce primary-source technical decision research"
-  default_prompt: "Use $technical-research to investigate this technical decision with primary sources."
-policy:
-  allow_implicit_invocation: true
