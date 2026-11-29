@@ -1,10 +1,11 @@
 {
   "name": "koto",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Claude Codeで、深く調べてから小さく確かな変更を行うための作業スタイル。",
   "author": {
     "name": "sori883"
   },
+  "license": "MIT",
   "homepage": "https://github.com/sori883/koto",
   "repository": "https://github.com/sori883/koto"
 }
