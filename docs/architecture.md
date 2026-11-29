@@ -257,7 +257,11 @@ no-commentsでのコメントの振り分けは次のとおりとする。
 
 実装や試験の中で見つかり、まだ決めていない事項である。決めたらこの節から消し、該当する節に書く。
 
-- **実際に動かして確かめていないプレイブック。** チケットを作るプレイブックのうち、Bug fixとMulti-phase plan以外（Feature、Refactoring、Perf issue、Visual parity、Hillclimb、Autonomous run、Autopilot）は、手順を揃えただけで動かしていない。PRが差し戻されてチケットを`pending`に戻す流れも試していない。
+- **headlessの試験では確かめられなかった部分。** 次のものは、対話のセッションで確かめる。
+  - Autonomous runの、`/loop`で自分を起こす仕組み。試験では2回とも1回の修正で終わり、Bug fixとして進んだ。
+  - Autopilotの担当を、クラウドのセッションで動かすこと。試験では、worktreeのサブエージェントで動いた。
+  - チケットを閉じるときに、Knowledgeに残すかを`AskUserQuestion`で利用者に聞く流れ。
+  - recallで、多くの会話記録をサブエージェントに分けて読む流れ。試験の記録は小さく、自分で読んだ。
 
 ## 検証
 
